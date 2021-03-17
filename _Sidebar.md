@@ -18,14 +18,14 @@
  [eSamrt3](esmart3)	
 
 # influxDB
- [show database](database)
+ [Show database](database)
 
- [export database](database_export)
+ [Export database](database_export)
 
 # grafana
  [All Dashboards](dashboards)
 
- [export database](database_export)
+ [Edit dashboards](dashboards_edit)
 
 # Solar Pi
- [Install Solar Pi (in addition to grafana dashboards](solarpi)
+ [install Solar Pi dashboard](solarpi)
