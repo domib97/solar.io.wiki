@@ -1,6 +1,6 @@
 # solar.io wiki
 
-#### [Home](Home)	 
+### [Home](Home)	 
  [Info](Info)
 
 # Installation	
