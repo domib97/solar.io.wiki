@@ -1,7 +1,7 @@
 # solar.io wiki
 
 ### [Home](Home)	 
- [Info](Info)
+#### [Info](Info)
 
 # Installation	
  [Prerequisite](Prerequisite)
@@ -19,10 +19,12 @@
 
 # influxDB
  [show database](database)
+
  [export database](database_export)
 
 # grafana
  [All Dashboards](dashboards)
+
  [export database](database_export)
 
 # Solar Pi
