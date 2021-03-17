@@ -1,24 +1,15 @@
 # solar.io wiki
 ### [Home](Home)	 
- [Prerequisite](Prerequisite)	
+ [Info](Info)	
 # Installation	
  [Interfaces](Interfaces)
  [Prerequisite](Prerequisite)
 
- [XML specification](XML-specification)	
-
- [Test_create tool](Test_create-tool)	
-
-# Running a test	
- [Local test](Local-test)	
-
- [Remote test](Remote-test)	
-
- [Pooling tests](Pooling-tests)	
+# Devices	
+ [All supported devices](Local-test)	
 
  [Sample rate](Sample-rate)	
 
 # Other	
  [Analysis and diagnostics](Analysis-and-diagnostics)	
 
- [Troubleshooting](Troubleshooting)
