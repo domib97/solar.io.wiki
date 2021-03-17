@@ -6,7 +6,7 @@
 # Installation	
  [Prerequisite](Prerequisite)
 
- [docker](docker)
+ [Docker](docker)
 
  [Pi arm32/64](piarm)
 
@@ -28,4 +28,4 @@
  [Edit dashboards](dashboards_edit)
 
 # Solar Pi
- [install Solar Pi dashboard](solarpi)
+ [Install Solar Pi dashboard](solarpi)
