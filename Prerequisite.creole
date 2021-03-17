@@ -1,5 +1,7 @@
+#{{https://www.kab24.de/shop/images/products/main/64229.jpg|RJ45}}
 #all dependencies:
 
+||
 | cron | php-common 
 | gnupg2 | php-pear 
 | apt-transport | php-sh2 
