@@ -1,1 +1,1 @@
-[Solar Pi source](https://github.com/domib97/solarpi)
+[Solar Pi source](https://github.com/Tafkas/solarpi)
