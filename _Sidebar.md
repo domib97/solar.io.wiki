@@ -15,7 +15,7 @@
 # Devices	
  [All supported devices](Local-test)	
 
- [Sample rate](Sample-rate)	
+ [eSamrt3](esmart3)	
 
 # influxDB
  [show database](database)
