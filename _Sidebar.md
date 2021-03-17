@@ -1,4 +1,4 @@
-# Home
+# solar.io wiki
 ### [Home](Home)	 
  [Prerequisite](Prerequisite)	
 # Installation	
